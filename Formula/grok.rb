@@ -1,9 +1,9 @@
 class Grok < Formula
   desc "Privacy-hardened fork of xai-org/grok-build"
   homepage "https://github.com/carmilea/grok-build"
-  url "https://github.com/carmilea/grok-build/releases/download/fork-1.1.1/grokzilla-1.1.1-macos-arm64.tar.gz"
-  version "1.1.1"
-  sha256 "dea250a1944a71683aef59556509b189b765d54ae463cb32e2bb85d13e94b580"
+  url "https://github.com/carmilea/grok-build/releases/download/fork-1.2.0-aliases-removed/grokzilla-1.2.0-macos-arm64.tar.gz"
+  version "1.2.0"
+  sha256 "88805a4a3848124c9798a943455c08283c9ba09eef89bc4249bbbac47c8014dd"
   license "Apache-2.0"
 
   depends_on arch: :arm64
